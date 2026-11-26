@@ -1,0 +1,16 @@
+:root {
+  --bg: #1e1e1e;
+  --bg-alt: #252526;
+  --text: #d4d4d4;
+  --accent: #0e639c;
+  --border: #3c3c3c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+}
