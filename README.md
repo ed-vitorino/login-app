@@ -1,16 +1,28 @@
-# React + Vite
+# login-app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React app I'm building to learn React fundamentals: state, props,
+conditional rendering, and component layout. It starts as a login screen
+and will grow into a personal dashboard.
 
-Currently, two official plugins are available:
+## What works right now
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Login screen with username + password inputs
+- On submit, `App` stores the username in state and swaps the view
+- Shows "Logged in as <username>" (placeholder for the dashboard)
 
-## React Compiler
+## What's coming next
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `Dashboard` component: empty sidebar + topbar
+- "Welcome <user>" in the top-right, Logout button in the top-left
+- Sidebar entries will appear as new features are added
 
-## Expanding the ESLint configuration
+## Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [React](https://react.dev/) — UI
+- [Vite](https://vitejs.dev/) — dev server + build tool
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
